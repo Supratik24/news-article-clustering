@@ -1,0 +1,6 @@
+topic,size,purity,top_words
+business,398,0.9623115577889447,"company, market, firm, growth, year, shares, economy, bank"
+politics,337,0.9525222551928784,"labour, government, election, party, blair, minister, people, secretary"
+sport,409,0.9902200488997555,"game, win, cup, match, team, players, england, injury"
+tech,263,0.9619771863117871,"people, technology, users, use, software, mobile, digital, online"
+entertainment,294,0.9591836734693877,"film, best, awards, music, star, award, year, actor"
