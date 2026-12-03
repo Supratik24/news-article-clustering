@@ -2,8 +2,6 @@
 
 News articles are grouped into five topics using only their text. K-Means on 100 principal components assigned **410 of 426 test articles (96.2%)** to the correct topic (`0.910` ARI, `0.889` NMI, `0.961` macro F1-score). Labels are used only to evaluate the clusters and never to train features or form clusters.
 
-**Report:** [News_Article_Clustering_Case_Study.pdf](report/News_Article_Clustering_Case_Study.pdf)
-
 ## Contents
 - [Quick start](#quick-start)
 - [Dataset and exploratory analysis](#dataset-and-exploratory-analysis)
